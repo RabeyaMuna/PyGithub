@@ -1626,8 +1626,8 @@ class Organization(CompletableGithubObject):
         """
         :calls: `PUT /orgs/{org}/code-security/configurations/{configuration_id}/defaults <https://docs.github.com/en/rest/code-security/configurations#set-a-code-security-configuration-as-a-default-for-an-organization>`_
         """
-        assert is_optional(default_for_new_repos, str), default_for_new_repos
         assert isinstance(id, int), id
+        assert is_optional(default_for_new_repos, str), default_for_new_repos
         put_parameters = NotSet.remove_unset_items({"default_for_new_repos": default_for_new_repos})
         headers, data = self._requester.requestJsonAndCheck(
             "PUT", f"{self.url}/code-security/configurations/{id}/defaults", input=put_parameters
