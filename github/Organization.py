@@ -1666,7 +1666,7 @@ class Organization(CompletableGithubObject):
             headers={"Accept": Consts.repoVisibilityPreview},
         )
 
-    def detach_security_config(self, selected_repository_ids: list[int]) -> None:
+    def detach_security_config_from_repositories(self, selected_repository_ids: list[int]) -> None:
         """
         :calls: `DELETE /orgs/{org}/code-security/configurations/detach <https://docs.github.com/en/rest/code-security/configurations#detach-configurations-from-repositories>`_
         """
