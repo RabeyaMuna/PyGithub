@@ -1633,7 +1633,7 @@ class Organization(CompletableGithubObject):
             "PUT", f"{self.url}/code-security/configurations/{id}/defaults", input=put_parameters
         )
 
-    def list_default_code_security_configs(self) -> PaginatedList[DefaultCodeSecurityConfig]:
+    def get_default_code_security_configs(self) -> PaginatedList[DefaultCodeSecurityConfig]:
         """
         :calls: `GET /orgs/{org}/code-security/configurations/defaults <https://docs.github.com/en/rest/code-security/configurations#get-default-code-security-configurations>`_
         :rtype: :class:`github.DefaultCodeSecurityConfig.DefaultCodeSecurityConfig`
