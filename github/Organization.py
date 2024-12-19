@@ -1645,7 +1645,7 @@ class Organization(CompletableGithubObject):
             firstParams=None,
         )
 
-    def attach_security_config(self, id: int, scope: str, selected_repository_ids: Opt[list[int]] = NotSet) -> None:
+    def attach_security_config_to_repositories(self, id: int, scope: str, selected_repository_ids: Opt[list[int]] = NotSet) -> None:
         """
         :calls: `POST /orgs/{org}/code-security/configurations/{configuration_id}/attach <https://docs.github.com/en/rest/code-security/configurations#attach-a-configuration-to-repositories>`_
         """
