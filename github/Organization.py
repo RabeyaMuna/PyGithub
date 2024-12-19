@@ -1539,7 +1539,7 @@ class Organization(CompletableGithubObject):
         )
         return github.CodeSecurityConfig.CodeSecurityConfig(self._requester, headers, data)
 
-    def update_code_security_config(
+    def edit_code_security_config(
         self,
         id: int,
         name: Opt[str] = NotSet,
