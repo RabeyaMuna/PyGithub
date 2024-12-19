@@ -1613,7 +1613,7 @@ class Organization(CompletableGithubObject):
 
     def get_code_security_config(self, id: int) -> CodeSecurityConfig:
         """
-        :calls: '/orgs/{org}/code-security/configurations/{configuration_id} <https://docs.github.com/en/rest/code-security/configurations#get-a-code-security-configurationt>`_
+        :calls: `GET /orgs/{org}/code-security/configurations/{configuration_id} <https://docs.github.com/en/rest/code-security/configurations#get-a-code-security-configurationt>`_
         :param id: configuration_id
         :rtype: github.CodeSecurityConfig.CodeSecurityConfig
         """
